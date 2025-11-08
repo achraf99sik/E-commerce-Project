@@ -82,9 +82,3 @@ Your goal is to develop a **website** that allows users to explore and purchase 
 - 🔑 Implement authentication for admin and users.
 - 📊 Add analytics with charts for sales insights.
 - 🧾 Enhance PDF generation with custom branding.
-
----
-
-### 🏁 Conclusion
-This project aims to combine collaboration, design, and functionality to deliver a professional, responsive, and user-friendly e-commerce website — showcasing the best of your team’s development skills.
-
